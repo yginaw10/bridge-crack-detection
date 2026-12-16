@@ -1,0 +1,50 @@
+{
+  "x16": {
+    "mode": "threshold",
+    "clahe_clip": 2.0,
+    "clahe_tile": 8,
+    "blur_k": 7,
+    "blackhat_k": 21,
+    "thr_block": 41,
+    "thr_c": -20,
+    "canny_low": 30,
+    "canny_high": 90,
+    "close_k": 1,
+    "open_k": 1,
+    "min_area": 200,
+    "min_elong": 2,
+    "work_width": 1024
+  },
+  "x4": {
+    "mode": "threshold",
+    "clahe_clip": 2.0,
+    "clahe_tile": 8,
+    "blur_k": 5,
+    "blackhat_k": 7,
+    "thr_block": 41,
+    "thr_c": -12,
+    "canny_low": 30,
+    "canny_high": 90,
+    "close_k": 1,
+    "open_k": 1,
+    "min_area": 50,
+    "min_elong": 2,
+    "work_width": 1024
+  },
+  "x8": {
+    "mode": "threshold",
+    "clahe_clip": 2.0,
+    "clahe_tile": 8,
+    "blur_k": 7,
+    "blackhat_k": 21,
+    "thr_block": 21,
+    "thr_c": -20,
+    "canny_low": 30,
+    "canny_high": 90,
+    "close_k": 1,
+    "open_k": 1,
+    "min_area": 50,
+    "min_elong": 2,
+    "work_width": 1024
+  }
+}
